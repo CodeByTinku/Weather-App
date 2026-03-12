@@ -19,7 +19,12 @@ A beautiful, responsive, and real-time weather application built with React, Red
 - **Data Fetching:** Axios
 - **Build Tool:** Vite
 
-### 🚀 Demo You can try **Weather-App** live here: [![Deploy with Vercel](https://vercel.com/button)](https://weather-app-wine-delta-90.vercel.app/)
+### 🚀 Demo You can try *Weather-App* live here: [![Deploy with Vercel](https://vercel.com/button)](https://weather-app-wine-delta-90.vercel.app/)
+
+## 📷 Screenshot: 👇👇
+![cannot loading!](<Screenshot 2026-03-12 094604.png>)
+
+---
 
 ## 🚀 Getting Started
 
